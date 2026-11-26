@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="2" name="Carbon, Graphite (reactor grade)">
+    <density value="1.7" units="g/cm3"/>
+    <nuclide name="B10" ao="1.982e-07"/>
+    <nuclide name="B11" ao="8.017999999999999e-07"/>
+    <nuclide name="C12" ao="0.9889210110779999"/>
+    <nuclide name="C13" ao="0.011077988922"/>
+  </material>
+  <material id="4" name="Carbon, Graphite (reactor grade)">
+    <density value="1.7" units="g/cm3"/>
+    <nuclide name="B10" ao="1.982e-07"/>
+    <nuclide name="B11" ao="8.017999999999999e-07"/>
+    <nuclide name="C12" ao="0.9889210110779999"/>
+    <nuclide name="C13" ao="0.011077988922"/>
+  </material>
+  <material id="6" name="Air (dry, near sea level)">
+    <density value="0.001205" units="g/cm3"/>
+    <nuclide name="Ar36" ao="1.5582455999999998e-05"/>
+    <nuclide name="Ar38" ao="2.938059e-06"/>
+    <nuclide name="Ar40" ao="0.0046524794849999995"/>
+    <nuclide name="C12" ao="0.0001483383"/>
+    <nuclide name="C13" ao="1.6616999999999997e-06"/>
+    <nuclide name="N14" ao="0.7815556365730001"/>
+    <nuclide name="N15" ao="0.0028733634270000003"/>
+    <nuclide name="O16" ao="0.21024854145"/>
+    <nuclide name="O17" ao="7.987424999999999e-05"/>
+    <nuclide name="O18" ao="0.00042158429999999996"/>
+  </material>
+</materials>
