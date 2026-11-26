@@ -1,0 +1,3 @@
+Aim: To produce a documented and validated benchmark model of the graphite stack with its Am-Be neutron source situated at University of Birmingham. 
+
+Description: There are three parts of the project in order to benchmark the graphite stack successfully. The first part involves building a rudimentary MCBEND model plus a hand estimate of λ and L, which serves as an independent guide/ cross-reference for the main OpenMC model. Secondly, collection of experimental data, physical dimensions, and characterisation of the graphite stack at UoB, from which λ and L are calculated. Finally, analysis of data - this involves looking at calculation vs. experiment (C/E), sensitivity studies, and uncertainties within the project.
